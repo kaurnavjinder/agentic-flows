@@ -21,7 +21,7 @@ Claude writes it on its own, picking up build commands, debugging patterns, and 
 Probably relates with context extraction
 
 # Skills
-A skill is a workflow you have repeated often enough to be worth saving, and what makes it efficient is the way it loads.
+A skill is a workflow or how-to, you have repeated often enough to be worth saving, loads when required.
 Point Claude at a prompt you keep reusing, or paste in an old chat transcript, and ask it to generate the skill for you.
 Ex : LinkedIn posts from session transcripts
 
