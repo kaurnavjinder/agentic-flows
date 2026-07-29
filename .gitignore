@@ -1,0 +1,45 @@
+# Prevent committing generated code, build artifacts, and environment-specific files
+
+# IDE/editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# Build outputs and generated directories
+node_modules/
+dist/
+build/
+out/
+generated/
+.generated/
+.autogen/
+.cache/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Java/other compiled files
+*.class
+*.jar
+*.war
+*.ear
+
+# Logs and temporary files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local environment files
+.env
+.env.*
+
+# Git and OS artifacts
+*.orig
+*~
